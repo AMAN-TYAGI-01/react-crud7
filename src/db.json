@@ -1,0 +1,38 @@
+{
+  "practice": [
+    {
+      "name": "advik",
+      "age": 33,
+      "city": "sehore",
+      "contact": 534545435,
+      "id": "4ffa"
+    },
+    {
+      "id": "3d9f"
+    },
+    {
+      "id": "10cc"
+    },
+    {
+      "id": "dbd5",
+      "name": "abhi",
+      "age": "44",
+      "city": "indore",
+      "contact": "60557345"
+    },
+    {
+      "id": "b2f7",
+      "name": "ashu",
+      "age": "4",
+      "city": "bhopal",
+      "contact": "8947542"
+    },
+    {
+      "id": "a70c",
+      "name": "deepak",
+      "age": "55",
+      "city": "indore",
+      "contact": "8947524"
+    }
+  ]
+}
